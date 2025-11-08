@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(180, 248, 180);
+    height: 100%;
+    width: 100vw;
+    padding: 20px 40px;
+}
+
+.plan_content, .offer_price {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: inherit;
+}
+
+.plan_title {
+    font-size: 2rem;
+    color: purple;
+    margin: 5px;
+}
+
+.plan_container {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.card_box {
+    width: 400px;
+    height: auto;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    border-right: 2px dotted black;
+}
+
+.card_header {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;        
+}
+
+.pink_header {
+    background-color: deeppink;
+}
+
+.blue_header {
+    background-color: blue;
+}
+
+.purple_header {
+    background-color: indigo;
+}
+
+.gold_header {
+    background-color: goldenrod;
+}
+
+h2 {
+    color: white;
+    font-family: sans-serif;
+}
+
+.card_content {
+    background-color:white;
+    height: 90px;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dotted black;
+}
+.ash_tag {
+    background-color: whitesmoke;
+}
+
+.offer_price {
+    height: 50px;
+    border: 1px solid black;
+    /* box-shadow: gray; */
+    padding: 0 10px;
+}
+
+.pink_button {
+    height: 50px;
+    width: 200px;
+    align-items: center;
+    justify-content: center;
+    background-color: deeppink;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.blue_button {
+    height: 50px;
+    width: 200px;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.purple_button {
+    height: 50px;
+    width: 200px;
+    align-items: center;
+    justify-content: center;
+    background-color: indigo;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.gold_button{
+    height: 50px;
+    width: 200px;
+    align-items: center;
+    justify-content: center;
+    background-color: goldenrod;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+
